@@ -1,25 +1,22 @@
 {
-  "updatedAt": "2026-11-30T00:01:32.404Z",
-  "count": 1830,
-  "summarized": 1322,
-  "fetched": 418,
-  "newCount": 28,
+  "updatedAt": "2026-11-30T01:01:26.282Z",
+  "count": 1842,
+  "summarized": 1323,
+  "fetched": 417,
+  "newCount": 30,
   "newByCategory": {
-    "경제": 15,
-    "문화": 2,
-    "IT": 6,
-    "정치": 4,
-    "과학": 1
+    "보도자료": 1,
+    "경제": 12,
+    "정치": 5,
+    "과학": 2,
+    "IT": 8,
+    "문화": 2
   },
-  "summarizedNow": 24,
-  "bodyFound": 23,
+  "summarizedNow": 26,
+  "bodyFound": 22,
   "pdfRead": 0,
   "hidden": 1,
   "moved": [
-    "정치→경제",
-    "과학→문화",
-    "문화→경제",
-    "IT→경제",
     "IT→경제",
     "IT→경제"
   ],
@@ -34,16 +31,16 @@
   "concept": null,
   "spacePhoto": null,
   "newTerms": [
-    "금리 인상"
+    "기술주"
   ],
   "keywords": [
     {
       "category": "경제",
       "query": "금융감독원",
       "hot": false,
-      "fetchedNow": 6,
-      "kept": 61,
-      "hidden": 30,
+      "fetchedNow": 3,
+      "kept": 60,
+      "hidden": 29,
       "dead": false,
       "sleeping": false
     },
@@ -63,7 +60,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 1,
-      "hidden": 2,
+      "hidden": 1,
       "dead": false,
       "sleeping": false
     },
@@ -92,7 +89,7 @@
       "query": "불공정거래",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 5,
+      "kept": 4,
       "hidden": 1,
       "dead": false,
       "sleeping": false
@@ -102,7 +99,7 @@
       "query": "미국 연준",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 12,
+      "kept": 13,
       "hidden": 4,
       "dead": false,
       "sleeping": false
@@ -111,8 +108,8 @@
       "category": "경제",
       "query": "환율",
       "hot": false,
-      "fetchedNow": 7,
-      "kept": 39,
+      "fetchedNow": 6,
+      "kept": 38,
       "hidden": 13,
       "dead": false,
       "sleeping": false
@@ -142,7 +139,7 @@
       "query": "가상자산 규제",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 6,
+      "kept": 7,
       "hidden": 1,
       "dead": false,
       "sleeping": false
@@ -162,8 +159,8 @@
       "query": "코스피 외국인",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 24,
-      "hidden": 11,
+      "kept": 23,
+      "hidden": 12,
       "dead": false,
       "sleeping": false
     },
@@ -182,7 +179,7 @@
       "query": "스테이블코인",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 8,
+      "kept": 7,
       "hidden": 3,
       "dead": false,
       "sleeping": false
@@ -201,7 +198,7 @@
       "category": "경제",
       "query": "비트코인",
       "hot": false,
-      "fetchedNow": 7,
+      "fetchedNow": 2,
       "kept": 2,
       "hidden": 1,
       "dead": false,
@@ -222,8 +219,8 @@
       "query": "보이스피싱",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 6,
-      "hidden": 16,
+      "kept": 7,
+      "hidden": 18,
       "dead": false,
       "sleeping": false
     },
@@ -241,7 +238,7 @@
       "category": "경제",
       "query": "상장폐지",
       "hot": false,
-      "fetchedNow": 7,
+      "fetchedNow": 6,
       "kept": 9,
       "hidden": 18,
       "dead": false,
@@ -292,7 +289,7 @@
       "query": "국회 본회의 강행",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 3,
+      "kept": 4,
       "hidden": 1,
       "dead": false,
       "sleeping": false
@@ -313,7 +310,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 4,
-      "hidden": 7,
+      "hidden": 12,
       "dead": false,
       "sleeping": false
     },
@@ -332,8 +329,8 @@
       "query": "이재명 대통령",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 149,
-      "hidden": 69,
+      "kept": 148,
+      "hidden": 71,
       "dead": false,
       "sleeping": false
     },
@@ -342,8 +339,8 @@
       "query": "오세훈",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 13,
-      "hidden": 25,
+      "kept": 14,
+      "hidden": 26,
       "dead": false,
       "sleeping": false
     },
@@ -352,8 +349,8 @@
       "query": "국민의힘 민주당",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 48,
-      "hidden": 27,
+      "kept": 47,
+      "hidden": 25,
       "dead": false,
       "sleeping": false
     },
@@ -373,7 +370,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 25,
-      "hidden": 61,
+      "hidden": 63,
       "dead": false,
       "sleeping": false
     },
@@ -382,8 +379,8 @@
       "query": "AI 반도체",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 152,
-      "hidden": 28,
+      "kept": 153,
+      "hidden": 26,
       "dead": false,
       "sleeping": false
     },
@@ -392,7 +389,7 @@
       "query": "핀테크",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 10,
+      "kept": 9,
       "hidden": 0,
       "dead": false,
       "sleeping": false
@@ -402,8 +399,8 @@
       "query": "천문학 연구",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 10,
-      "hidden": 2,
+      "kept": 9,
+      "hidden": 3,
       "dead": false,
       "sleeping": false
     },
@@ -411,8 +408,8 @@
       "category": "과학",
       "query": "과학 연구 성과",
       "hot": false,
-      "fetchedNow": 3,
-      "kept": 30,
+      "fetchedNow": 7,
+      "kept": 31,
       "hidden": 10,
       "dead": false,
       "sleeping": false
@@ -423,7 +420,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 10,
-      "hidden": 1,
+      "hidden": 2,
       "dead": false,
       "sleeping": false
     },
@@ -431,7 +428,7 @@
       "category": "문화",
       "query": "미술관 전시",
       "hot": false,
-      "fetchedNow": 5,
+      "fetchedNow": 7,
       "kept": 6,
       "hidden": 0,
       "dead": false,
@@ -442,7 +439,7 @@
       "query": "클래식 공연",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 5,
+      "kept": 6,
       "hidden": 3,
       "dead": false,
       "sleeping": false
@@ -451,7 +448,7 @@
       "category": "문화",
       "query": "연극",
       "hot": false,
-      "fetchedNow": 3,
+      "fetchedNow": 4,
       "kept": 6,
       "hidden": 4,
       "dead": false,
@@ -462,7 +459,7 @@
       "query": "베스트셀러",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 3,
+      "kept": 2,
       "hidden": 1,
       "dead": false,
       "sleeping": false
@@ -472,8 +469,8 @@
       "query": "영화 개봉",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 10,
-      "hidden": 11,
+      "kept": 11,
+      "hidden": 12,
       "dead": false,
       "sleeping": false
     },
@@ -481,8 +478,8 @@
       "category": "문화",
       "query": "드라마",
       "hot": false,
-      "fetchedNow": 5,
-      "kept": 52,
+      "fetchedNow": 7,
+      "kept": 51,
       "hidden": 24,
       "dead": false,
       "sleeping": false
@@ -492,7 +489,7 @@
       "query": "젠슨 황 복귀",
       "hot": true,
       "fetchedNow": 7,
-      "kept": 37,
+      "kept": 38,
       "hidden": 23,
       "dead": false,
       "sleeping": false
@@ -512,7 +509,7 @@
       "query": "엔비디아 젠슨 황",
       "hot": true,
       "fetchedNow": 7,
-      "kept": 2,
+      "kept": 3,
       "hidden": 5,
       "dead": false,
       "sleeping": false
@@ -543,7 +540,7 @@
       "hot": true,
       "fetchedNow": 7,
       "kept": 5,
-      "hidden": 22,
+      "hidden": 23,
       "dead": false,
       "sleeping": false
     },
