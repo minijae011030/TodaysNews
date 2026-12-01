@@ -1,10 +1,52 @@
 [
   {
+    "key": "온라인을통한신종미신고가상자산영업에적극대응하겠습니다",
+    "id": "4ae6e48b7b",
+    "category": "보도자료",
+    "label": "보도자료",
+    "keepDays": 30,
+    "title": "온라인을 통한 신종 미신고 가상자산 영업에 적극 대응하겠습니다. - FIU, 12.1(화) 「신종 가상자산 영업행위 대응 관련 민간 전문가 간담회」 개최.",
+    "link": "https://www.fsc.go.kr/no010101/88280",
+    "source": "금융위원회",
+    "publishedAt": "2026-12-01T05:00:54.190Z",
+    "snippet": "",
+    "titleTried": true,
+    "titleFix": 2,
+    "attachment": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=88280&fileTy=ATTACH&fileNo=2",
+    "summary": "금융정보분석원이 메신저나 SNS 등 온라인을 통한 신종 미신고 가상자산 영업행위에 적극 대응하기 위해 관계기관 및 민간 전문가 간담회를 개최했습니다. 참석자들은 기술적 형태와 관계없이 가상자산 취급 행위 여부에 따라 특금법상 신고의무를 판단해야 한다는 데 공감했습니다.",
+    "sv": 2,
+    "tags": [
+      "가상자산",
+      "FIU",
+      "특금법"
+    ],
+    "essayPoint": "배경: 메신저와 SNS 등 온라인 공간을 매개로 가상자산 거래, 상품권 구매, 레퍼럴 추천 등 새로운 형태의 미신고 가상자산 영업이 확산되면서 자금세탁 위험이 커짐에 따라 열렸습니다.\n근거: 미신고 불법 영업행위에 대해서는 5년 이하의 징역 또는 5천만원 이하의 벌금이 부과되며, 위반건당 최대 1억원의 과태료가 부과됩니다.\n쟁점: 해외에 소재한 서비스나 새로운 기술적 형태의 플랫폼에 대해 어디까지 신고의무를 부과할 것인지와 관련해 규제의 실효성과 집행력 확보를 두고 명확한 기준 정립이 요구됩니다.",
+    "theme": "가상자산·디지털금융",
+    "terms": [
+      "특금법",
+      "레퍼럴"
+    ]
+  },
+  {
+    "key": "몰라서못찾은퇴직연금아직1710억원이남아있습니다",
+    "id": "0a87e9809e",
+    "category": "보도자료",
+    "label": "보도자료",
+    "keepDays": 30,
+    "title": "몰라서 못 찾은 퇴직연금, 아직 1,710억원이 남아 있습니다!.",
+    "link": "https://www.fsc.go.kr/no010101/88279",
+    "source": "금융위원회",
+    "publishedAt": "2026-12-01T05:00:54.190Z",
+    "snippet": "",
+    "hidden": true,
+    "duplicate": true
+  },
+  {
     "key": "커버드콜etf관련투자자유의사항안내",
     "id": "1756df35c7",
     "category": "보도자료",
     "label": "보도자료",
-    "keepDays": 30,
+    "keepDays": 90,
     "title": "커버드콜 ETF 관련 투자자 유의사항 안내",
     "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250116&menuNo=200218",
     "source": "금융감독원",
@@ -32,7 +74,7 @@
     "id": "cf8bc889d0",
     "category": "보도자료",
     "label": "보도자료",
-    "keepDays": 30,
+    "keepDays": 90,
     "title": "내부회계관리제도 관련 법규 적용에 유의하세요",
     "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250117&menuNo=200218",
     "source": "금융감독원",
@@ -80,7 +122,8 @@
     "theme": "소비자보호·분쟁",
     "terms": [
       "퇴직연금"
-    ]
+    ],
+    "coverage": 2
   },
   {
     "key": "2610월중기업의직접금융조달실적",
