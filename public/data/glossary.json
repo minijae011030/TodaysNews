@@ -1560,6 +1560,12 @@
     "level": 3
   },
   {
+    "term": "메모리",
+    "definition": "일반 명사이므로 금융·경제·정책 전문 용어에 해당하지 않아 제외합니다.",
+    "addedAt": "2026-12-02",
+    "level": 3
+  },
+  {
     "term": "메자닌",
     "aliases": [
       "Mezzanine"

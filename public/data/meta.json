@@ -1,41 +1,42 @@
 {
-  "updatedAt": "2026-12-01T22:02:41.947Z",
-  "count": 2028,
-  "summarized": 1377,
-  "fetched": 404,
-  "newCount": 32,
+  "updatedAt": "2026-12-01T23:01:15.729Z",
+  "count": 2036,
+  "summarized": 1373,
+  "fetched": 450,
+  "newCount": 28,
   "newByCategory": {
-    "보도자료": 1,
-    "문화": 4,
-    "경제": 12,
-    "정치": 6,
+    "경제": 15,
+    "문화": 3,
     "IT": 7,
-    "과학": 2
+    "정치": 2,
+    "과학": 1
   },
-  "summarizedNow": 27,
-  "bodyFound": 22,
-  "pdfRead": 1,
-  "hidden": 0,
+  "summarizedNow": 22,
+  "bodyFound": 19,
+  "pdfRead": 0,
+  "hidden": 4,
   "moved": [
-    "경제→정치",
-    "IT→경제",
-    "IT→문화",
-    "IT→경제",
     "정치→문화",
+    "과학→경제",
+    "IT→경제",
+    "IT→경제",
+    "IT→경제",
     "IT→경제"
   ],
   "llmFailedBatches": 0,
   "failedFeeds": [],
-  "concept": "공정가액",
+  "concept": null,
   "spacePhoto": null,
-  "newTerms": [],
+  "newTerms": [
+    "메모리"
+  ],
   "keywords": [
     {
       "category": "경제",
       "query": "금융감독원",
       "hot": false,
-      "fetchedNow": 7,
-      "kept": 69,
+      "fetchedNow": 4,
+      "kept": 67,
       "hidden": 44,
       "dead": false,
       "sleeping": false
@@ -45,8 +46,8 @@
       "query": "기준금리",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 78,
-      "hidden": 38,
+      "kept": 77,
+      "hidden": 39,
       "dead": false,
       "sleeping": false
     },
@@ -65,7 +66,7 @@
       "query": "자본시장 제도",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 26,
+      "kept": 25,
       "hidden": 20,
       "dead": false,
       "sleeping": false
@@ -95,8 +96,8 @@
       "query": "미국 연준",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 16,
-      "hidden": 8,
+      "kept": 15,
+      "hidden": 9,
       "dead": false,
       "sleeping": false
     },
@@ -104,8 +105,8 @@
       "category": "경제",
       "query": "환율",
       "hot": false,
-      "fetchedNow": 6,
-      "kept": 47,
+      "fetchedNow": 7,
+      "kept": 46,
       "hidden": 14,
       "dead": false,
       "sleeping": false
@@ -155,8 +156,8 @@
       "query": "코스피 외국인",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 27,
-      "hidden": 13,
+      "kept": 28,
+      "hidden": 14,
       "dead": false,
       "sleeping": false
     },
@@ -165,8 +166,8 @@
       "query": "소비자물가",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 13,
-      "hidden": 10,
+      "kept": 17,
+      "hidden": 11,
       "dead": false,
       "sleeping": false
     },
@@ -174,7 +175,7 @@
       "category": "경제",
       "query": "스테이블코인",
       "hot": false,
-      "fetchedNow": 5,
+      "fetchedNow": 7,
       "kept": 12,
       "hidden": 18,
       "dead": false,
@@ -185,7 +186,7 @@
       "query": "주가 폭락",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 2,
+      "kept": 3,
       "hidden": 2,
       "dead": false,
       "sleeping": false
@@ -194,9 +195,9 @@
       "category": "경제",
       "query": "비트코인",
       "hot": false,
-      "fetchedNow": 5,
-      "kept": 3,
-      "hidden": 5,
+      "fetchedNow": 7,
+      "kept": 4,
+      "hidden": 7,
       "dead": false,
       "sleeping": false
     },
@@ -204,7 +205,7 @@
       "category": "경제",
       "query": "은행 횡령",
       "hot": false,
-      "fetchedNow": 7,
+      "fetchedNow": 6,
       "kept": 1,
       "hidden": 0,
       "dead": false,
@@ -222,20 +223,10 @@
     },
     {
       "category": "경제",
-      "query": "금융사고 제재",
-      "hot": false,
-      "fetchedNow": 6,
-      "kept": 0,
-      "hidden": 0,
-      "dead": true,
-      "sleeping": true
-    },
-    {
-      "category": "경제",
       "query": "보험사 건전성",
       "hot": false,
-      "fetchedNow": 6,
-      "kept": 2,
+      "fetchedNow": 5,
+      "kept": 1,
       "hidden": 2,
       "dead": false,
       "sleeping": false
@@ -266,7 +257,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 7,
-      "hidden": 3,
+      "hidden": 4,
       "dead": false,
       "sleeping": false
     },
@@ -335,7 +326,7 @@
       "query": "이재명 대통령",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 138,
+      "kept": 134,
       "hidden": 62,
       "dead": false,
       "sleeping": false
@@ -356,7 +347,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 56,
-      "hidden": 24,
+      "hidden": 26,
       "dead": false,
       "sleeping": false
     },
@@ -375,8 +366,8 @@
       "query": "해킹 개인정보 유출",
       "hot": false,
       "fetchedNow": 4,
-      "kept": 24,
-      "hidden": 63,
+      "kept": 23,
+      "hidden": 62,
       "dead": false,
       "sleeping": false
     },
@@ -385,8 +376,8 @@
       "query": "AI 반도체",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 168,
-      "hidden": 24,
+      "kept": 170,
+      "hidden": 25,
       "dead": false,
       "sleeping": false
     },
@@ -415,7 +406,7 @@
       "query": "과학 연구 성과",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 36,
+      "kept": 37,
       "hidden": 10,
       "dead": false,
       "sleeping": false
@@ -425,7 +416,7 @@
       "query": "노벨상",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 12,
+      "kept": 11,
       "hidden": 12,
       "dead": false,
       "sleeping": false
@@ -475,7 +466,7 @@
       "query": "영화 개봉",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 14,
+      "kept": 15,
       "hidden": 9,
       "dead": false,
       "sleeping": false
@@ -484,9 +475,29 @@
       "category": "문화",
       "query": "드라마",
       "hot": false,
-      "fetchedNow": 4,
-      "kept": 41,
+      "fetchedNow": 7,
+      "kept": 40,
       "hidden": 9,
+      "dead": false,
+      "sleeping": false
+    },
+    {
+      "category": "경제",
+      "query": "용인 JTX 영세율",
+      "hot": true,
+      "fetchedNow": 7,
+      "kept": 0,
+      "hidden": 0,
+      "dead": false,
+      "sleeping": false
+    },
+    {
+      "category": "경제",
+      "query": "국민연금 지급 예산",
+      "hot": true,
+      "fetchedNow": 7,
+      "kept": 0,
+      "hidden": 0,
       "dead": false,
       "sleeping": false
     },
@@ -496,7 +507,7 @@
       "hot": true,
       "fetchedNow": 7,
       "kept": 22,
-      "hidden": 16,
+      "hidden": 17,
       "dead": false,
       "sleeping": false
     },
@@ -512,12 +523,62 @@
     },
     {
       "category": "정치",
+      "query": "조희대 탄핵",
+      "hot": true,
+      "fetchedNow": 7,
+      "kept": 0,
+      "hidden": 0,
+      "dead": false,
+      "sleeping": false
+    },
+    {
+      "category": "정치",
+      "query": "언론 4법",
+      "hot": true,
+      "fetchedNow": 7,
+      "kept": 0,
+      "hidden": 2,
+      "dead": false,
+      "sleeping": false
+    },
+    {
+      "category": "정치",
+      "query": "민주유공자법",
+      "hot": true,
+      "fetchedNow": 7,
+      "kept": 0,
+      "hidden": 0,
+      "dead": false,
+      "sleeping": false
+    },
+    {
+      "category": "정치",
       "query": "오세훈 국무회의",
       "hot": true,
       "fetchedNow": 7,
       "kept": 0,
       "hidden": 0,
       "dead": true,
+      "sleeping": false
+    },
+    {
+      "category": "IT",
+      "query": "인터넷우체국 해킹",
+      "hot": true,
+      "fetchedNow": 7,
+      "kept": 0,
+      "hidden": 0,
+      "dead": false,
+      "sleeping": false
+    },
+    {
+      "category": "IT",
+      "query": "한국거래소 해킹",
+      "hot": true,
+      "fetchedNow": 7,
+      "kept": 0,
+      "hidden": 0,
+      "dead": false,
       "sleeping": false
     },
     {
@@ -529,17 +590,19 @@
       "hidden": 1,
       "dead": true,
       "sleeping": false
+    },
+    {
+      "category": "경제",
+      "query": "금융사고 제재",
+      "hot": false,
+      "fetchedNow": 0,
+      "kept": 0,
+      "hidden": 0,
+      "dead": true,
+      "sleeping": true
     }
   ],
-  "newHot": [
-    "경제:용인 JTX 영세율",
-    "경제:국민연금 지급 예산",
-    "정치:조희대 탄핵",
-    "정치:언론 4법",
-    "정치:민주유공자법",
-    "IT:인터넷우체국 해킹",
-    "IT:한국거래소 해킹"
-  ],
+  "newHot": [],
   "keywordsSlept": [],
   "keywordsWoke": []
 }
