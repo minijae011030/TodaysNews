@@ -1,5 +1,29 @@
 [
   {
+    "key": "금융위원회인사보도사무처장",
+    "id": "de87dc7bf8",
+    "category": "보도자료",
+    "label": "보도자료",
+    "keepDays": 30,
+    "title": "금융위원회 인사보도(사무처장).",
+    "link": "https://www.fsc.go.kr/no010101/88313",
+    "source": "금융위원회",
+    "publishedAt": "2026-12-04T01:01:40.377Z",
+    "snippet": "",
+    "titleTried": true,
+    "titleFix": 2,
+    "attachment": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=88313&fileTy=ATTACH&fileNo=2",
+    "summary": "금융위원회가 2026년 12월 4일 자로 전요섭 금융정책국장을 사무처장으로 임명하는 인사를 단행했습니다.",
+    "sv": 2,
+    "tags": [
+      "금융위원회",
+      "인사",
+      "사무처장"
+    ],
+    "essayPoint": "배경: 금융정책을 총괄하는 주요 보직인 사무처장 자리에 전요섭 현 금융정책국장이 임명되면서 조직 개편과 정책 추진에 변화가 예상됩니다.\n근거: 2026년 12월 4일 자로 전요섭 금융정책국장이 사무처장으로 임명되었습니다.\n쟁점: 고위직 인사를 통한 조직 쇄신이 실제 금융시장 안정과 규제 합리화로 이어질지, 향후 정책 집행의 실효성에 관심이 모아집니다.",
+    "theme": "기타"
+  },
+  {
     "key": "fss어린이금융스쿨8기참가자를모집합니다",
     "id": "3add794365",
     "category": "보도자료",
