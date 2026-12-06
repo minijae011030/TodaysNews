@@ -1,28 +1,25 @@
 {
-  "updatedAt": "2026-12-06T02:01:28.973Z",
-  "count": 1874,
-  "summarized": 1326,
-  "fetched": 459,
-  "newCount": 28,
+  "updatedAt": "2026-12-06T03:01:22.329Z",
+  "count": 1873,
+  "summarized": 1321,
+  "fetched": 454,
+  "newCount": 24,
   "newByCategory": {
-    "경제": 12,
-    "정치": 6,
+    "정치": 4,
+    "경제": 11,
     "문화": 2,
-    "과학": 2,
-    "IT": 6
+    "IT": 7
   },
-  "summarizedNow": 23,
+  "summarizedNow": 19,
   "bodyFound": 22,
   "pdfRead": 0,
-  "hidden": 2,
+  "hidden": 3,
   "moved": [
+    "IT→경제",
+    "IT→경제",
     "경제→정치",
     "IT→경제",
-    "경제→과학",
-    "IT→경제",
-    "IT→경제",
-    "IT→경제",
-    "IT→경제"
+    "경제→IT"
   ],
   "llmFailedBatches": 0,
   "failedFeeds": [
@@ -34,7 +31,10 @@
   ],
   "concept": null,
   "spacePhoto": null,
-  "newTerms": [],
+  "newTerms": [
+    "통상 리스크",
+    "보호무역"
+  ],
   "keywords": [
     {
       "category": "경제",
@@ -42,7 +42,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 50,
-      "hidden": 27,
+      "hidden": 26,
       "dead": false,
       "sleeping": false
     },
@@ -50,9 +50,9 @@
       "category": "경제",
       "query": "기준금리",
       "hot": false,
-      "fetchedNow": 7,
-      "kept": 58,
-      "hidden": 23,
+      "fetchedNow": 6,
+      "kept": 61,
+      "hidden": 24,
       "dead": false,
       "sleeping": false
     },
@@ -72,7 +72,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 17,
-      "hidden": 9,
+      "hidden": 10,
       "dead": false,
       "sleeping": false
     },
@@ -81,7 +81,7 @@
       "query": "공매도",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 6,
+      "kept": 7,
       "hidden": 0,
       "dead": false,
       "sleeping": false
@@ -101,7 +101,7 @@
       "query": "미국 연준",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 17,
+      "kept": 16,
       "hidden": 8,
       "dead": false,
       "sleeping": false
@@ -111,7 +111,7 @@
       "query": "환율",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 42,
+      "kept": 43,
       "hidden": 25,
       "dead": false,
       "sleeping": false
@@ -121,8 +121,8 @@
       "query": "국회 정무위원회",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 15,
-      "hidden": 5,
+      "kept": 12,
+      "hidden": 2,
       "dead": false,
       "sleeping": false
     },
@@ -132,7 +132,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 1,
-      "hidden": 1,
+      "hidden": 0,
       "dead": false,
       "sleeping": false
     },
@@ -151,7 +151,7 @@
       "query": "은행 대출 규제",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 4,
+      "kept": 5,
       "hidden": 0,
       "dead": false,
       "sleeping": false
@@ -181,7 +181,7 @@
       "query": "스테이블코인",
       "hot": false,
       "fetchedNow": 6,
-      "kept": 12,
+      "kept": 11,
       "hidden": 4,
       "dead": false,
       "sleeping": false
@@ -201,7 +201,7 @@
       "query": "비트코인",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 47,
+      "kept": 48,
       "hidden": 31,
       "dead": false,
       "sleeping": false
@@ -271,8 +271,8 @@
       "query": "코리아 디스카운트",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 4,
-      "hidden": 11,
+      "kept": 5,
+      "hidden": 14,
       "dead": false,
       "sleeping": false
     },
@@ -321,7 +321,7 @@
       "query": "원내대표 회동",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 2,
+      "kept": 1,
       "hidden": 2,
       "dead": false,
       "sleeping": false
@@ -341,8 +341,8 @@
       "query": "오세훈",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 3,
-      "hidden": 21,
+      "kept": 2,
+      "hidden": 18,
       "dead": false,
       "sleeping": false
     },
@@ -352,7 +352,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 48,
-      "hidden": 21,
+      "hidden": 24,
       "dead": false,
       "sleeping": false
     },
@@ -381,7 +381,7 @@
       "query": "AI 반도체",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 154,
+      "kept": 153,
       "hidden": 47,
       "dead": false,
       "sleeping": false
@@ -392,7 +392,7 @@
       "hot": false,
       "fetchedNow": 6,
       "kept": 10,
-      "hidden": 6,
+      "hidden": 5,
       "dead": false,
       "sleeping": false
     },
@@ -411,8 +411,8 @@
       "query": "과학 연구 성과",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 37,
-      "hidden": 17,
+      "kept": 35,
+      "hidden": 18,
       "dead": false,
       "sleeping": false
     },
@@ -422,7 +422,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 6,
-      "hidden": 3,
+      "hidden": 4,
       "dead": false,
       "sleeping": false
     },
@@ -430,8 +430,8 @@
       "category": "문화",
       "query": "미술관 전시",
       "hot": false,
-      "fetchedNow": 7,
-      "kept": 7,
+      "fetchedNow": 6,
+      "kept": 8,
       "hidden": 2,
       "dead": false,
       "sleeping": false
@@ -452,7 +452,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 7,
-      "hidden": 8,
+      "hidden": 9,
       "dead": false,
       "sleeping": false
     },
@@ -470,9 +470,9 @@
       "category": "문화",
       "query": "영화 개봉",
       "hot": false,
-      "fetchedNow": 7,
-      "kept": 9,
-      "hidden": 9,
+      "fetchedNow": 4,
+      "kept": 7,
+      "hidden": 8,
       "dead": false,
       "sleeping": false
     },
@@ -481,7 +481,7 @@
       "query": "드라마",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 45,
+      "kept": 46,
       "hidden": 21,
       "dead": false,
       "sleeping": false
@@ -511,8 +511,8 @@
       "query": "젠슨 황 복귀",
       "hot": true,
       "fetchedNow": 7,
-      "kept": 22,
-      "hidden": 13,
+      "kept": 20,
+      "hidden": 12,
       "dead": false,
       "sleeping": false
     },
@@ -531,8 +531,8 @@
       "query": "조희대 탄핵",
       "hot": true,
       "fetchedNow": 7,
-      "kept": 28,
-      "hidden": 39,
+      "kept": 27,
+      "hidden": 42,
       "dead": false,
       "sleeping": false
     },
@@ -541,8 +541,8 @@
       "query": "언론 4법",
       "hot": true,
       "fetchedNow": 7,
-      "kept": 4,
-      "hidden": 7,
+      "kept": 3,
+      "hidden": 9,
       "dead": false,
       "sleeping": false
     },
