@@ -1,11 +1,10 @@
 {
   "v": 3,
-  "date": "2015-04-30",
-  "title": "MESSENGER's First Day",
-  "credit": "NASA/JHU APL/CIW",
-  "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
-  "hdImage": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=4096&h=4096&fit=clip",
-  "titleKo": "메신저 탐사선이 바라본 수성의 첫 하루",
-  "story": "태양계의 가장 안쪽 행성인 수성에서는 낮에서 다음 낮까지의 태양일이 지구 기준으로 약 176일이나 됩니다. 2011년 4월, 메신저 탐사선은 수성 궤도에서의 첫 번째 태양일 동안 수성 표면의 거의 전체를 촬영하는 데 성공했습니다. 수집된 수천 장의 이미지를 바탕으로 수성 표면의 흑백 지도와 컬러 지도가 정밀하게 제작되었습니다. 메신저는 4년이 넘는 임무 수행 끝에 2015년 수성 표면에 충돌하며 성공적인 탐사 활동을 마무리했습니다."
+  "date": "2026-12-06",
+  "title": "Parker: Sounds of the Solar Wind",
+  "credit": "NASA",
+  "link": "https://apod.nasa.gov/apod/ap261206.html",
+  "video": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SolarWindSounds_Parker.mp4",
+  "titleKo": "태양풍의 소리를 듣다",
+  "story": "우주 공간은 소리가 잘 전달되지 않지만, 미국 항공우주국(NASA)의 파커 태양 탐사선이 수집한 입자 충돌과 자기장 데이터를 바탕으로 태양풍의 소리를 구현했습니다. 이번 영상의 오디오 트랙에서는 으스스한 플라즈마 진동음과 허리케인 같은 휘슬러 모드 파동 등 다양한 우주 소리를 들려줍니다. 또한 탐사선 카메라에 포착된 지구, 목성, 수성 등의 행성과 우주선 이미지에 부딪히는 강력한 우주선 폭발 모습도 함께 확인할 수 있습니다."
 }
