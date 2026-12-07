@@ -1,10 +1,11 @@
 {
   "v": 3,
-  "date": "2026-12-06",
-  "title": "Parker: Sounds of the Solar Wind",
+  "date": "2026-12-07",
+  "title": "Deep Andromeda",
   "credit": "NASA",
-  "link": "https://apod.nasa.gov/apod/ap261206.html",
-  "video": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SolarWindSounds_Parker.mp4",
-  "titleKo": "태양풍의 소리를 듣다",
-  "story": "우주 공간은 소리가 잘 전달되지 않지만, 미국 항공우주국(NASA)의 파커 태양 탐사선이 수집한 입자 충돌과 자기장 데이터를 바탕으로 태양풍의 소리를 구현했습니다. 이번 영상의 오디오 트랙에서는 으스스한 플라즈마 진동음과 허리케인 같은 휘슬러 모드 파동 등 다양한 우주 소리를 들려줍니다. 또한 탐사선 카메라에 포착된 지구, 목성, 수성 등의 행성과 우주선 이미지에 부딪히는 강력한 우주선 폭발 모습도 함께 확인할 수 있습니다."
+  "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
+  "hdImage": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=4096&h=4096&fit=clip",
+  "titleKo": "깊은 은하 안드로메다",
+  "story": "안드로메다는 지구에서 가장 가까운 대형 나선은하이기에 천문학자들과 아마추어들 모두에게 친숙한 천체입니다. 하지만 2년이 넘는 시간 동안 약 250시간에 달하는 노출을 통해 촬영된 이 깊은 사진 속 안드로메다는 우리가 평소에 보던 모습과는 사뭇 다릅니다. 사진에는 우리 은하 주변의 성간 가스나 안드로메다 자체의 별들과 연관된 것으로 보이는 푸르고 붉은 빛의 이온화된 가스 필라멘트들이 놀라울 정도로 선명하게 포착되어 있습니다."
 }
