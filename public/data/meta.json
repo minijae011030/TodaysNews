@@ -1,25 +1,24 @@
 {
-  "updatedAt": "2026-12-07T10:01:57.239Z",
-  "count": 1881,
-  "summarized": 1315,
-  "fetched": 440,
-  "newCount": 31,
+  "updatedAt": "2026-12-07T11:02:47.609Z",
+  "count": 1878,
+  "summarized": 1310,
+  "fetched": 433,
+  "newCount": 30,
   "newByCategory": {
-    "정치": 6,
     "문화": 3,
-    "경제": 11,
-    "IT": 10,
-    "과학": 1
+    "IT": 11,
+    "정치": 6,
+    "과학": 1,
+    "경제": 9
   },
-  "summarizedNow": 26,
-  "bodyFound": 24,
+  "summarizedNow": 17,
+  "bodyFound": 12,
   "pdfRead": 0,
   "hidden": 0,
   "moved": [
-    "IT→경제",
-    "과학→문화"
+    "경제→문화"
   ],
-  "llmFailedBatches": 0,
+  "llmFailedBatches": 1,
   "failedFeeds": [
     {
       "category": "문화",
@@ -36,7 +35,7 @@
       "query": "금융감독원",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 50,
+      "kept": 49,
       "hidden": 19,
       "dead": false,
       "sleeping": false
@@ -47,7 +46,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 74,
-      "hidden": 35,
+      "hidden": 33,
       "dead": false,
       "sleeping": false
     },
@@ -67,7 +66,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 36,
-      "hidden": 26,
+      "hidden": 27,
       "dead": false,
       "sleeping": false
     },
@@ -96,7 +95,7 @@
       "query": "미국 연준",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 20,
+      "kept": 21,
       "hidden": 8,
       "dead": false,
       "sleeping": false
@@ -106,7 +105,7 @@
       "query": "환율",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 31,
+      "kept": 33,
       "hidden": 16,
       "dead": false,
       "sleeping": false
@@ -117,7 +116,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 5,
-      "hidden": 3,
+      "hidden": 4,
       "dead": false,
       "sleeping": false
     },
@@ -166,8 +165,8 @@
       "query": "소비자물가",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 14,
-      "hidden": 6,
+      "kept": 13,
+      "hidden": 4,
       "dead": false,
       "sleeping": false
     },
@@ -175,7 +174,7 @@
       "category": "경제",
       "query": "스테이블코인",
       "hot": false,
-      "fetchedNow": 3,
+      "fetchedNow": 2,
       "kept": 4,
       "hidden": 6,
       "dead": false,
@@ -186,7 +185,7 @@
       "query": "주가 폭락",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 11,
+      "kept": 10,
       "hidden": 4,
       "dead": false,
       "sleeping": false
@@ -197,7 +196,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 44,
-      "hidden": 44,
+      "hidden": 43,
       "dead": false,
       "sleeping": false
     },
@@ -225,7 +224,7 @@
       "category": "경제",
       "query": "보험사 건전성",
       "hot": false,
-      "fetchedNow": 6,
+      "fetchedNow": 5,
       "kept": 2,
       "hidden": 0,
       "dead": false,
@@ -255,8 +254,8 @@
       "category": "경제",
       "query": "국민연금 기금",
       "hot": false,
-      "fetchedNow": 7,
-      "kept": 3,
+      "fetchedNow": 5,
+      "kept": 4,
       "hidden": 0,
       "dead": false,
       "sleeping": false
@@ -326,8 +325,8 @@
       "query": "이재명 대통령",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 123,
-      "hidden": 61,
+      "kept": 121,
+      "hidden": 60,
       "dead": false,
       "sleeping": false
     },
@@ -347,7 +346,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 47,
-      "hidden": 34,
+      "hidden": 36,
       "dead": false,
       "sleeping": false
     },
@@ -366,8 +365,8 @@
       "query": "해킹 개인정보 유출",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 27,
-      "hidden": 26,
+      "kept": 31,
+      "hidden": 25,
       "dead": false,
       "sleeping": false
     },
@@ -376,7 +375,7 @@
       "query": "AI 반도체",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 149,
+      "kept": 148,
       "hidden": 45,
       "dead": false,
       "sleeping": false
@@ -385,8 +384,8 @@
       "category": "IT",
       "query": "핀테크",
       "hot": false,
-      "fetchedNow": 4,
-      "kept": 10,
+      "fetchedNow": 3,
+      "kept": 9,
       "hidden": 2,
       "dead": false,
       "sleeping": false
@@ -406,7 +405,7 @@
       "query": "과학 연구 성과",
       "hot": false,
       "fetchedNow": 7,
-      "kept": 30,
+      "kept": 31,
       "hidden": 23,
       "dead": false,
       "sleeping": false
@@ -425,7 +424,7 @@
       "category": "문화",
       "query": "미술관 전시",
       "hot": false,
-      "fetchedNow": 5,
+      "fetchedNow": 4,
       "kept": 9,
       "hidden": 1,
       "dead": false,
@@ -435,7 +434,7 @@
       "category": "문화",
       "query": "클래식 공연",
       "hot": false,
-      "fetchedNow": 5,
+      "fetchedNow": 2,
       "kept": 5,
       "hidden": 0,
       "dead": false,
@@ -446,7 +445,7 @@
       "query": "연극",
       "hot": false,
       "fetchedNow": 6,
-      "kept": 10,
+      "kept": 11,
       "hidden": 9,
       "dead": false,
       "sleeping": false
@@ -467,7 +466,7 @@
       "hot": false,
       "fetchedNow": 7,
       "kept": 16,
-      "hidden": 13,
+      "hidden": 14,
       "dead": false,
       "sleeping": false
     },
@@ -475,8 +474,8 @@
       "category": "문화",
       "query": "드라마",
       "hot": false,
-      "fetchedNow": 5,
-      "kept": 35,
+      "fetchedNow": 7,
+      "kept": 34,
       "hidden": 17,
       "dead": false,
       "sleeping": false
@@ -506,7 +505,7 @@
       "query": "젠슨 황 복귀",
       "hot": true,
       "fetchedNow": 7,
-      "kept": 15,
+      "kept": 14,
       "hidden": 6,
       "dead": false,
       "sleeping": false
@@ -526,8 +525,8 @@
       "query": "조희대 탄핵",
       "hot": true,
       "fetchedNow": 7,
-      "kept": 33,
-      "hidden": 44,
+      "kept": 35,
+      "hidden": 40,
       "dead": false,
       "sleeping": false
     },
