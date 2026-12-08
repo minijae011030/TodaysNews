@@ -6191,6 +6191,16 @@
     "level": 1
   },
   {
+    "term": "GPU",
+    "aliases": [
+      "Graphics Processing Unit",
+      "그래픽 처리 장치"
+    ],
+    "definition": "컴퓨터 그래픽을 처리하기 위해 설계된 병렬 연산 장치입니다. 최근에는 인공지능 학습과 대규모 데이터 분석 등 고성능 컴퓨팅(HPC) 분야의 핵심 장비로 활용됩니다.",
+    "addedAt": "2026-12-08",
+    "level": 3
+  },
+  {
     "term": "HBM",
     "aliases": [
       "High Bandwidth Memory",
