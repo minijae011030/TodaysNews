@@ -1,11 +1,10 @@
 {
   "v": 3,
-  "date": "2026-12-08",
-  "title": "Carina Nebula Complex from Roman Space Telescope",
-  "credit": "NASA",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&h=796&fit=clip",
-  "hdImage": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=4096&h=4096&fit=clip",
-  "titleKo": "로만 우주망원경이 포착한 용골자리 성운 복합체",
-  "story": "나사의 새로운 낸시 그레이스 로만 우주망원경이 지구에서 관측할 수 있는 가장 활발한 별들의 고향 중 하나인 용골자리 성운 복합체를 촬영했습니다. 이번에 공개된 사진은 새로운 망원경이 찍은 초기 이미지 중 하나로, 젊은 별들 근처의 빛나는 가스와 어두운 먼지 속 세밀한 구조들을 생생하게 보여줍니다. 이 적외선 사진은 푸른색 가스 호크를 포함해 다양한 가시광선 색상으로 변환되어 표현되었습니다. 앞으로 이 망원경은 넓은 시야를 활용해 수많은 외계 행성과 초신성을 발견하는 데 기여할 것입니다."
+  "date": "2026-12-09",
+  "title": "Gaia Discovers Thousands of Potential Exoplanets",
+  "credit": "Credit: ESA/Gaia/DPAC - CC BY-SA 3.0 IGO. ​​​​​​ Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Poznań), Lukasz Wyrzykowski (Astronomical Observatory, University of Warsaw, Poland/NCBJ, Warsaw, Poland).",
+  "link": "https://apod.nasa.gov/apod/ap261209.html",
+  "video": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.mp4",
+  "titleKo": "가이아 우주망원경이 발견한 수천 개의 외계행성 후보들",
+  "story": "은하수에 반짝이는 홀리데이 조명처럼 보이는 이 영상의 점들은 유럽우주국(ESA)의 가이아 임무가 찾아낸 외계행성 후보들입니다. 각각의 반짝임은 행성이 별 앞을 지나가며 빛을 가리는 현상을 눈에 보이게 과장해서 표현한 것입니다. 가이아는 5년 반 동안 우리 은하와 마젤란은하 전역에서 무려 9,600개의 잠재적 행성을 밝혀냈습니다."
 }
